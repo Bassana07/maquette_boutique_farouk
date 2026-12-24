@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vos informations | MaBoutique PDF</title>
+    <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/commande.css">
+</head>
+<body>
+<main class="split">
+    <section class="visual">
+        <a href="../index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span><span class="brand-name">MaBoutique PDF</span></a>
+        <div class="visual-card"><h1>Plus qu'une étape.</h1><p>Vérifiez bien votre e-mail : c'est là que le PDF sera envoyé.</p><div class="line"><span>Lancer son petit commerce</span><span>2 000 FCFA</span></div></div>
+    </section>
+    <section class="panel">
+        <div class="form">
+            <a href="../index.html" class="mobile-brand"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span><span class="brand-name">MaBoutique PDF</span></a>
+            <a class="back" href="produit.html"><i class="fa-solid fa-arrow-left"></i> Retour au produit</a>
+            <p class="steps">Étape 1 sur 2</p>
+            <h2>Vos informations</h2>
+            <p class="lead">Aucun compte à créer.</p>
+            <form action="paiement.html">
+                <div class="group"><label for="nom">Nom complet</label><input type="text" id="nom" placeholder="Awa Ouédraogo" autocomplete="name"></div>
+                <div class="group"><label for="mail">Adresse e-mail</label><input type="email" id="mail" placeholder="nom@email.com" autocomplete="email"></div>
+                <div class="group"><label for="mail2">Confirmer l'e-mail</label><input type="email" id="mail2" placeholder="nom@email.com"></div>
+                <div class="group"><label for="tel">Téléphone</label><input type="tel" id="tel" placeholder="+226 70 00 00 00" autocomplete="tel"></div>
+                <label class="check"><input type="checkbox"><span>J'accepte que ces informations servent à traiter ma commande.</span></label>
+                <button class="btn-primary full">Continuer vers le paiement</button>
+            </form>
+        </div>
+    </section>
+</main>
+</body>
+</html>

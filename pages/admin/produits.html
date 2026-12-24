@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits | MaBoutique PDF</title>
+    <link rel="stylesheet" href="../../assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/admin.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar"><a href="../../index.html" class="logo"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span><span class="brand-name">MaBoutique PDF</span></a><nav class="nav"><a href="dashboard.html" class=""><i class="fa-solid fa-table-cells-large"></i>Tableau de bord</a><a href="produits.html" class="active"><i class="fa-solid fa-file-pdf"></i>Produits</a></nav><a class="logout" href="connexion.html"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</a></aside>
+    <main class="main">
+        <section class="box">
+            <div class="head"><h2>Produits</h2><a class="btn-primary" href="#ajout"><i class="fa-solid fa-plus"></i> Ajouter un PDF</a></div>
+            <div class="scroll"><table><thead><tr><th>Titre</th><th>Prix</th><th>Statut</th><th>Actions</th></tr></thead><tbody><tr><td>Lancer son petit commerce</td><td>2 000 F</td><td><span class="status ok">En vente</span></td><td><a href="#">Modifier</a> · <a href="#">Retirer</a></td></tr><tr><td>10 modèles de CV</td><td>1 000 F</td><td><span class="status ok">En vente</span></td><td><a href="#">Modifier</a> · <a href="#">Retirer</a></td></tr><tr><td>30 recettes faciles</td><td>1 500 F</td><td><span class="status ok">En vente</span></td><td><a href="#">Modifier</a> · <a href="#">Retirer</a></td></tr></tbody></table></div>
+        </section>
+        <section class="box" id="ajout">
+            <h2>Nouveau produit</h2>
+            <form>
+                <p><label for="t">Titre</label></p><input type="text" id="t">
+                <p><label for="pr">Prix (FCFA)</label></p><input type="text" id="pr" inputmode="numeric">
+                <p><label for="d">Description</label></p><textarea id="d" rows="3"></textarea>
+                <p><label for="f">Fichier PDF (50 Mo maximum)</label></p><input type="file" id="f" accept="application/pdf">
+                <p><button type="button" class="btn-dark">Publier</button></p>
+            </form>
+        </section>
+    </main>
+</div>
+</body>
+</html>

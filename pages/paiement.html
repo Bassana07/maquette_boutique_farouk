@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement | MaBoutique PDF</title>
+    <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/commande.css">
+</head>
+<body>
+<main class="split">
+    <section class="visual">
+        <a href="../index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span><span class="brand-name">MaBoutique PDF</span></a>
+        <div class="visual-card"><h1>Paiement de votre commande</h1><p>Le document est envoyé dès que le paiement est confirmé.</p><div class="line"><span>Lancer son petit commerce</span><span>2 000 FCFA</span></div></div>
+    </section>
+    <section class="panel">
+        <div class="form">
+            <a href="../index.html" class="mobile-brand"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span><span class="brand-name">MaBoutique PDF</span></a>
+            <a class="back" href="commande.html"><i class="fa-solid fa-arrow-left"></i> Modifier mes informations</a>
+            <p class="steps">Étape 2 sur 2</p>
+            <h2>Payer 2 000 FCFA</h2>
+            <p class="lead">Choisissez votre moyen de paiement.</p>
+            <form action="confirmation.html">
+                <div class="pay">
+                    <label><input type="radio" name="op" id="om" checked> Orange Money</label>
+                    <label><input type="radio" name="op" id="moov"> Moov Money</label>
+                </div>
+                <div class="om-only">
+                    <div class="note">1. Sur votre téléphone Orange, composez<strong>*144*4*6#</strong>2. Saisissez ci-dessous le code OTP obtenu.</div>
+                    <div class="group"><label for="otp">Code OTP</label><input class="otp" type="text" id="otp" inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="one-time-code"></div>
+                </div>
+                <div class="moov-only">
+                    <div class="note">Après avoir cliqué sur Payer, validez la demande reçue sur votre téléphone Moov.</div>
+                </div>
+                <button class="btn-primary full">Payer 2 000 FCFA</button>
+            </form>
+            <p class="secure"><i class="fa-solid fa-lock"></i> Ne communiquez jamais votre code secret mobile money.</p>
+        </div>
+    </section>
+</main>
+</body>
+</html>

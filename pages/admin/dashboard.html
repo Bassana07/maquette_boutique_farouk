@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord | MaBoutique PDF</title>
+    <link rel="stylesheet" href="../../assets/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/admin.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar"><a href="../../index.html" class="logo"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span><span class="brand-name">MaBoutique PDF</span></a><nav class="nav"><a href="dashboard.html" class="active"><i class="fa-solid fa-table-cells-large"></i>Tableau de bord</a><a href="produits.html" class=""><i class="fa-solid fa-file-pdf"></i>Produits</a></nav><a class="logout" href="connexion.html"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</a></aside>
+    <main class="main">
+        <section class="box"><h1>Tableau de bord</h1><p>Exemple avec des données fictives.</p></section>
+        <section class="stats">
+            <div class="box"><p>Ventes</p><div class="big">2</div></div>
+            <div class="box"><p>Revenus</p><div class="big">4 000 F</div></div>
+            <div class="box"><p>Paiements en attente</p><div class="big">1</div></div>
+        </section>
+        <section class="box">
+            <div class="head"><h2>Commandes</h2><input type="search" placeholder="N°, e-mail ou téléphone" aria-label="Rechercher une commande"></div>
+            <div class="scroll"><table><thead><tr><th>N°</th><th>Client</th><th>Produit</th><th>Opérateur</th><th>Montant</th><th>Statut</th><th>Action</th></tr></thead><tbody><tr><td>CMD-0004</td><td>Client A</td><td>10 modèles de CV</td><td>Moov</td><td>1 000 F</td><td><span class="status wait">En attente</span></td><td>—</td></tr><tr><td>CMD-0003</td><td>Client B</td><td>30 recettes faciles</td><td>Orange</td><td>1 500 F</td><td><span class="status fail">Échouée</span></td><td>—</td></tr><tr><td>CMD-0002</td><td>Client C</td><td>Lancer son petit commerce</td><td>Orange</td><td>2 000 F</td><td><span class="status ok">Livrée</span></td><td><a href="#">Renvoyer</a></td></tr><tr><td>CMD-0001</td><td>Client D</td><td>Lancer son petit commerce</td><td>Moov</td><td>2 000 F</td><td><span class="status ok">Livrée</span></td><td><a href="#">Renvoyer</a></td></tr></tbody></table></div>
+        </section>
+    </main>
+</div>
+</body>
+</html>
